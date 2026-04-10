@@ -1,0 +1,142 @@
+/* خلفية مستقبلية */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  direction: rtl;
+  text-align: right;
+
+  /* خلفية جريديانت حديثة */
+  background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #0f2027);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+
+  color: white;
+}
+
+/* حركة الخلفية */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* الكونتينر */
+.container {
+  max-width: 850px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  border-radius: 15px;
+
+  /* Glass effect */
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* العنوان */
+h1 {
+  text-align: center;
+  color: #00ffe5;
+  text-shadow: 0 0 10px #00ffe5;
+}
+
+/* النص */
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #e0e0e0;
+}
+
+/* اللينك */
+a {
+  display: inline-block;
+  margin: 10px 0;
+  padding: 10px 15px;
+  color: #0f0c29;
+  background: #00ffe5;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 0 15px #00ffe5;
+  transition: 0.3s;
+}
+
+a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00ffe5;
+}
+
+/* الصورة */
+img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 15px 0;
+  box-shadow: 0 0 20px rgba(0,255,229,0.3);
+}
+
+/* القائمة */
+ul {
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  border-radius: 10px;
+  list-style: square;
+}
+
+/* الجدول */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255,255,255,0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background: #00ffe5;
+  color: #0f0c29;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: rgba(255,255,255,0.05);
+}
+
+/* الفورم */
+form {
+  background: rgba(255,255,255,0.08);
+  padding: 20px;
+  border-radius: 10px;
+  backdrop-filter: blur(8px);
+}
+
+/* inputs */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* زر الإرسال */
+input[type="submit"] {
+  background: #00ffe5;
+  color: #0f0c29;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 15px #00ffe5;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00ffe5;
+}
